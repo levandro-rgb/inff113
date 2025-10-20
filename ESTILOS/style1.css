@@ -1,0 +1,48 @@
+*{
+    margin:0px; padding:0px;
+ }
+ .padre{  
+     padding: 5px;
+     margin: 5px; 
+     height: 550px;
+ }
+ .titulo{
+    background-color: bisque;
+    margin: 5px;
+    height: 15%;
+ }
+ .tit1{
+     text-align: center;
+     font-weight: 600;
+ }
+ .titulo li{
+     display: inline;
+     text-decoration: none;
+ }
+ .contenido{
+     position:relative;
+     width: 100%;
+     height: 100%;
+     overflow: hidden;
+     margin: 5px;
+ }
+ .fondo{
+     position: absolute;
+     top: 0;
+     left: 0;
+     width: 100%;
+     height: 100%;
+     object-fit: cover;
+     z-index: -1;
+ }
+ .pie{
+    background-color:rgb(236, 157, 91);
+    margin: 5px;
+    height: 10%;
+ }
+ h2{
+     font-size: 50px;
+     text-align: center;
+     color: rgb(29, 48, 29);
+     margin-top: 30PX;
+ }
